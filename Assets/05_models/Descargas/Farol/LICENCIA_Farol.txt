@@ -1,0 +1,4 @@
+Farol callejero (Lantern) — glTF Sample Assets de Khronos Group.
+© 2017, Microsoft. Licencia Creative Commons Zero v1.0 Universal (CC0, dominio público).
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern
+Convertido de GLB a OBJ (escala 0,125 → unos 3,2 m de alto) para La Última Mentira.

@@ -1,0 +1,13 @@
+VOCES DE LOS DIÁLOGOS — La Última Mentira
+
+Todas las líneas tienen voz: aventura, historia, tutorial de la mesa, y cada línea del protagonista en 4 versiones (Finn, Bárbara, Fernando, Rae).
+Las voces salen de macOS y se generan con: La Última Mentira › Voces: generar todas (voces de macOS).
+
+¿Quieres poner tu propia voz (o la de un amigo)?
+  1. Busca la línea en Logs/voces.txt (código · personaje · voz).
+  2. Graba un audio y reemplaza el archivo con el MISMO nombre (por ejemplo A01.wav).
+     Las líneas del protagonista llevan el pirata al final: A05_finn.wav, A05_rae.wav...
+  3. Borra esa línea (A01) de _generadas.txt: así, si vuelves a generar, tu grabación no se pisa.
+
+Si cambias un texto del guion, vuelve a generar para que la voz diga lo nuevo.
+Las voces de mejor calidad se descargan en Ajustes del Sistema › Accesibilidad › Contenido leído › Voz del sistema › Gestionar voces (Español).

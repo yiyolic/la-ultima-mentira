@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1347473949274738914
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9018990025103473601}
+  - component: {fileID: 3219580229726380126}
+  m_Layer: 0
+  m_Name: Recursos
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9018990025103473601
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1347473949274738914}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3219580229726380126
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1347473949274738914}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db51ceeae56604df3b5a20bf2321423e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LUM.RecursosAventura
+  Fuente: {fileID: 12800000, guid: 0675e72f5607445399917f6e39bd82e5, type: 3}
+  Marco: {fileID: 21300000, guid: 33a41a726498d4471b1e98c1171b9eb1, type: 3}
+  IconoCartas: {fileID: 0}
+  IconoBoleto: {fileID: 0}
+  IconoOro: {fileID: 0}
+  IconoMapa: {fileID: 0}
+  Sonidos:
+  - {fileID: 8300000, guid: 38131dc7f73b84a1097377aab67e574d, type: 3}
+  - {fileID: 8300000, guid: 923038179c4ac416da68c3c765781687, type: 3}
+  - {fileID: 8300000, guid: 99eda9b378ec442e7bbf40d268f4785d, type: 3}
+  - {fileID: 8300000, guid: 47fb37d219ccb4e8e9b49a1d4f7d1781, type: 3}
+  - {fileID: 8300000, guid: a9f03dba335964b1d9b6c6415cd47ec2, type: 3}
+  - {fileID: 8300000, guid: dcaef2e8d7cd74b3480ce5df1c9d8cb0, type: 3}
+  - {fileID: 8300000, guid: d9a19ac60a1b34942be700bf39ae0226, type: 3}
+  - {fileID: 8300000, guid: 2cc7258fb6da241fd89bca49466b6e1c, type: 3}
+  - {fileID: 8300000, guid: a95b0a6cb5631413d87c4c94e71c9fca, type: 3}
+  - {fileID: 8300000, guid: 81324c2188e2b4b6ba2d806031f434d8, type: 3}
+  - {fileID: 8300000, guid: a0ef908db10d945618431bb262aed4e1, type: 3}
+  - {fileID: 8300000, guid: cd882920dde81479a8cb861e898641dc, type: 3}
+  - {fileID: 8300000, guid: 0eb7f2a72448d4be39b7537de0f04ea3, type: 3}
+  - {fileID: 8300000, guid: 829a2cdf6ceb447ddb5ad278b22d8764, type: 3}
+  - {fileID: 8300000, guid: 1f136bb15d7874de4ade77fc4ed7689a, type: 3}
+  - {fileID: 8300000, guid: 8d0410abc95fe460b85bfaf5d8ee27e4, type: 3}
+  - {fileID: 8300000, guid: c6904515538a3482cad0f5f78eab8c21, type: 3}
+  - {fileID: 8300000, guid: f28996b782e4e4aa8bcaa742d8ac2f49, type: 3}
+  - {fileID: 8300000, guid: 1abb79493e30944db81cd109c92aad49, type: 3}
+  - {fileID: 8300000, guid: 94b67c97c6081482ca53ed1f02183d8e, type: 3}
+  - {fileID: 8300000, guid: b0759cc53d3794e858c1d0cba4823512, type: 3}
+  - {fileID: 8300000, guid: ed36cc7afc951496c99c625bc2810081, type: 3}
+  - {fileID: 8300000, guid: 7897162687f1a4ab58721b175437cdf9, type: 3}
+  - {fileID: 8300000, guid: 0e82e9b5bf8db44838835b21fe4fdac9, type: 3}
+  - {fileID: 8300000, guid: 2c69d91fb8fc4428986acc7349892554, type: 3}
+  - {fileID: 8300000, guid: ace607b1cf3a4431fa682e77d1d9b12a, type: 3}
+  - {fileID: 8300000, guid: 4772c92b24bb346a08d03cf9e7b3ce15, type: 3}
+  - {fileID: 8300000, guid: 935073bb642cc4c1992964b44cf8cd75, type: 3}
+  - {fileID: 8300000, guid: 4f2aa8797ed594cc4a125f6d59c4ea2e, type: 3}
+  - {fileID: 8300000, guid: 6082b37a8af14473eae2c4d74b79bf0c, type: 3}
+  - {fileID: 8300000, guid: 3a9e4478e10bc462f842ab3583cbc52f, type: 3}
+  - {fileID: 8300000, guid: 41155e03571ae4d45b79de53e7426442, type: 3}
+  - {fileID: 8300000, guid: cf4752c480b684c3c8511d27715402a0, type: 3}
+  - {fileID: 8300000, guid: 6e082e9ad30f643a382b1d07631f836a, type: 3}
+  - {fileID: 8300000, guid: 441ffc82bf2924497b797a046fd87101, type: 3}
+  - {fileID: 8300000, guid: e92be48b6001c4d23b766f87c469ab51, type: 3}
+  - {fileID: 8300000, guid: a2ea33d2727de4d98b6b45bd6f2a8eba, type: 3}
+  - {fileID: 8300000, guid: 3460a7121ea77475ebaf3728c58eaf38, type: 3}
+  - {fileID: 8300000, guid: 76ee8931bdeef45f3b775c8bb3903e9b, type: 3}
+  - {fileID: 8300000, guid: 08064635528054b42b38533da28bc173, type: 3}
+  - {fileID: 8300000, guid: 469a6a9f8dd1946ae9b4ce8bfe7d7392, type: 3}
+  - {fileID: 8300000, guid: 26f3ec6a46b19483ca51b184ccd388ca, type: 3}
+  MusicaPuerto: {fileID: 8300000, guid: 923038179c4ac416da68c3c765781687, type: 3}
+  MusicaBarco: {fileID: 8300000, guid: 99eda9b378ec442e7bbf40d268f4785d, type: 3}
+  MusicaPrecipicio: {fileID: 0}

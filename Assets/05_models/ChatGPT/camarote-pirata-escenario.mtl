@@ -1,0 +1,48 @@
+newmtl madera
+Kd 0.3843 0.2510 0.1725
+Ka 0 0 0
+Ks 0.1 0.1 0.1
+d 1
+illum 2
+
+newmtl tabla
+Kd 0.5216 0.3529 0.2235
+Ka 0 0 0
+Ks 0.1 0.1 0.1
+d 1
+illum 2
+
+newmtl viga
+Kd 0.2235 0.1490 0.1216
+Ka 0 0 0
+Ks 0.1 0.1 0.1
+d 1
+illum 2
+
+newmtl laton
+Kd 0.7451 0.5451 0.2627
+Ka 0 0 0
+Ks 0.1 0.1 0.1
+d 1
+illum 2
+
+newmtl mar
+Kd 0.1412 0.2784 0.3490
+Ka 0 0 0
+Ks 0.1 0.1 0.1
+d 1
+illum 2
+
+newmtl tela
+Kd 0.3686 0.1333 0.1569
+Ka 0 0 0
+Ks 0.1 0.1 0.1
+d 1
+illum 2
+
+newmtl luz
+Kd 1.0000 0.8314 0.5333
+Ka 0 0 0
+Ks 0.1 0.1 0.1
+d 1
+illum 2

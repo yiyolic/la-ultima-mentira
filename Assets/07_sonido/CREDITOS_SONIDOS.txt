@@ -1,0 +1,20 @@
+SONIDOS DE «LA ÚLTIMA MENTIRA» — todos con licencia CC0 (dominio público, uso comercial permitido, sin atribución obligatoria)
+
+Grabaciones de Meta «Oculus Audio Pack» (CC0 1.0)
+  github.com/facebookincubator/Meta-open-sound
+  ambiente_lluvia, ambiente_bandera, impacto, dolor_1, dolor_2, dolor_alien, muerte_jugador,
+  muerte_alien, risa_1, risa_2, risa_3, acusacion, victoria, derrota, monedas, moneda_caida,
+  cadenas, paginas, clic_madera
+
+Kenney «Casino Audio» (CC0) — kenney.nl
+  carta_colocar_1..4, carta_deslizar_1..3, barajar, carta_revelar, recoger_1..2
+
+Kenney «RPG Audio» (CC0) — kenney.nl
+  crujido_1..3 (crujidos de madera del barco)
+
+OpenGameArt «100 CC0 SFX» y «100 CC0 SFX #2» de rubberduck (CC0)
+  disparo_1, trueno, canon (cañón) — copias tomadas de github.com/novincode/atomcut-library
+  y github.com/EternityForest/Free-SFX
+
+disparo_pistola = mezcla de disparo_1 + cola grave de canon (hecha para este juego)
+Todos se convirtieron a OGG y se normalizó el volumen.

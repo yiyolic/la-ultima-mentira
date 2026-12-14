@@ -1,0 +1,37 @@
+# ── Unity: carpetas que Unity regenera solo ──
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ── Builds y comprimidos (pesan mucho; se vuelven a sacar desde Unity) ──
+/[Bb]uild*/
+/[Bb]uilds/
+*_DoNotShip/
+*.zip
+*.app/
+*.apk
+*.aab
+
+# ── Archivos del editor de código (se regeneran) ──
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+.vs/
+.vscode/
+.idea/
+
+# ── Otros ──
+.DS_Store
+mono_crash.*.json
+/_to_delete/
+sysinfo.txt
+crashlytics-build.properties

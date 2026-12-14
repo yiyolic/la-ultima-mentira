@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &532535215023885286
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 95309115892404193}
+  - component: {fileID: 6083003924667905799}
+  - component: {fileID: 3764221533580247659}
+  - component: {fileID: 672712765541343632}
+  m_Layer: 0
+  m_Name: Juego
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &95309115892404193
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532535215023885286}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6083003924667905799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532535215023885286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 104a43f7c61974f9fa176b5dd5a9ad17, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LUM.TableWorld
+  CamaraPrefab: {fileID: 9144254479149782050, guid: ba9d8c0a4498f469ba84ec1205daa849, type: 3}
+  PostProcesoPrefab: {fileID: 4800369850794472809, guid: 454daf4f2ace842c495dbcaf7a2a367c, type: 3}
+  MaterialRetro: {fileID: 0}
+  ResolucionRetro: 300
+  EscenarioPrefab: {fileID: 9145354144649019167, guid: 77cd45045d0aa4149be3a9070832091a, type: 3}
+  NavePrefab: {fileID: 0}
+  Escenarios:
+  - {fileID: 9145354144649019167, guid: 77cd45045d0aa4149be3a9070832091a, type: 3}
+  - {fileID: 7388339396337273646, guid: 62a1d6410ab854637926e3b189b75801, type: 3}
+  - {fileID: 8927240299690484496, guid: 026a1a01ec87c4fd18c18f1ab88d9191, type: 3}
+  - {fileID: 3310129293954417429, guid: 50452d445cdae47e2a793fa5acd56b86, type: 3}
+  MesaPrefab: {fileID: 1639232686053870960, guid: 247476c87f5494b7288375d51b974f40, type: 3}
+  TesoroPrefab: {fileID: 8399927527008120848, guid: 2c9adf9846849455ea68da209f6127c2, type: 3}
+  SillaPrefab: {fileID: 4232130601274213243, guid: 4d4b4570c463b411d99f142f1d669356, type: 3}
+  PersonajesPrefabs:
+  - {fileID: 5001355270976478696, guid: ee1b3c60c28fb44db8bd3d36de97dbf4, type: 3}
+  - {fileID: 3064913407496930412, guid: f34927d2a27964a118f4c270742e3154, type: 3}
+  - {fileID: 622387804584498176, guid: 8a694d60e192f4c29b357f3ea43ca7ef, type: 3}
+  - {fileID: 6338824489691658201, guid: 751ac91e0bd0f46fcbcc6fbcbf81d97b, type: 3}
+  PirataPrefab: {fileID: 7113745213325086775, guid: 9b9cb8085918049c186b6581f3f4527a, type: 3}
+  CartaPrefab: {fileID: 5907872524713077505, guid: 542b0019bd3684f49a0087760efb1469, type: 3}
+  Arte: {fileID: 11400000, guid: a7902361c413b4fce96ba2a271ea1120, type: 2}
+  AnilloTurnoPrefab: {fileID: 8967727371288011776, guid: bee4b337c6b0f429cb22de747b0d1751, type: 3}
+  RayoPrefab: {fileID: 2330862364326523932, guid: fc35b59ca36074de387b1b8a28ffa349, type: 3}
+  ConfetiPrefab: {fileID: 1981069349893937984, guid: 3f9091797d1344d3795c8c91e49e8599, type: 3}
+  LuzPulsoPrefab: {fileID: 1970046679629581603, guid: c4520e9358b034ab8b2b8173dcd36588, type: 3}
+  AlturaMesa: 1.8319999
+  RadioAsientos: 3.1620002
+  AlturaManoBots: 2.382
+  PosMazoFuera: {x: -1.45, y: 0, z: 0.95}
+  AlturaOjos: 3.0819998
+  DistanciaOjos: 2.9120002
+  MiradaHorizontal: 62
+  MiradaVertical: 24
+--- !u!114 &3764221533580247659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532535215023885286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 96e4c3e48aad84e1baed2c284a950f00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LUM.AudioKit
+  CartaColocar:
+  - {fileID: 8300000, guid: d9a19ac60a1b34942be700bf39ae0226, type: 3}
+  - {fileID: 8300000, guid: 2cc7258fb6da241fd89bca49466b6e1c, type: 3}
+  - {fileID: 8300000, guid: a95b0a6cb5631413d87c4c94e71c9fca, type: 3}
+  - {fileID: 8300000, guid: 81324c2188e2b4b6ba2d806031f434d8, type: 3}
+  CartaDeslizar:
+  - {fileID: 8300000, guid: a0ef908db10d945618431bb262aed4e1, type: 3}
+  - {fileID: 8300000, guid: cd882920dde81479a8cb861e898641dc, type: 3}
+  - {fileID: 8300000, guid: 0eb7f2a72448d4be39b7537de0f04ea3, type: 3}
+  Barajar: {fileID: 8300000, guid: 47fb37d219ccb4e8e9b49a1d4f7d1781, type: 3}
+  CartaRevelar: {fileID: 8300000, guid: 829a2cdf6ceb447ddb5ad278b22d8764, type: 3}
+  RecogerPila:
+  - {fileID: 8300000, guid: 6e082e9ad30f643a382b1d07631f836a, type: 3}
+  - {fileID: 8300000, guid: 441ffc82bf2924497b797a046fd87101, type: 3}
+  Disparo: {fileID: 8300000, guid: b0759cc53d3794e858c1d0cba4823512, type: 3}
+  Impacto: {fileID: 8300000, guid: 4772c92b24bb346a08d03cf9e7b3ce15, type: 3}
+  DolorHumano:
+  - {fileID: 8300000, guid: ed36cc7afc951496c99c625bc2810081, type: 3}
+  - {fileID: 8300000, guid: 7897162687f1a4ab58721b175437cdf9, type: 3}
+  DolorAlien: {fileID: 8300000, guid: 0e82e9b5bf8db44838835b21fe4fdac9, type: 3}
+  MuerteJugador: {fileID: 8300000, guid: 41155e03571ae4d45b79de53e7426442, type: 3}
+  MuerteAlien: {fileID: 8300000, guid: 3a9e4478e10bc462f842ab3583cbc52f, type: 3}
+  Risas:
+  - {fileID: 8300000, guid: e92be48b6001c4d23b766f87c469ab51, type: 3}
+  - {fileID: 8300000, guid: a2ea33d2727de4d98b6b45bd6f2a8eba, type: 3}
+  - {fileID: 8300000, guid: 3460a7121ea77475ebaf3728c58eaf38, type: 3}
+  Acusacion: {fileID: 8300000, guid: 38131dc7f73b84a1097377aab67e574d, type: 3}
+  Paginas: {fileID: 8300000, guid: cf4752c480b684c3c8511d27715402a0, type: 3}
+  Cadenas: {fileID: 8300000, guid: a9f03dba335964b1d9b6c6415cd47ec2, type: 3}
+  Victoria: {fileID: 8300000, guid: 26f3ec6a46b19483ca51b184ccd388ca, type: 3}
+  Derrota: {fileID: 8300000, guid: 1abb79493e30944db81cd109c92aad49, type: 3}
+  Monedas: {fileID: 8300000, guid: 4f2aa8797ed594cc4a125f6d59c4ea2e, type: 3}
+  MonedaCaida: {fileID: 8300000, guid: 935073bb642cc4c1992964b44cf8cd75, type: 3}
+  Canon: {fileID: 8300000, guid: dcaef2e8d7cd74b3480ce5df1c9d8cb0, type: 3}
+  Clic: {fileID: 8300000, guid: 1f136bb15d7874de4ade77fc4ed7689a, type: 3}
+  Lluvia: {fileID: 8300000, guid: 99eda9b378ec442e7bbf40d268f4785d, type: 3}
+  Bandera: {fileID: 8300000, guid: 923038179c4ac416da68c3c765781687, type: 3}
+  Trueno: {fileID: 8300000, guid: 469a6a9f8dd1946ae9b4ce8bfe7d7392, type: 3}
+  Crujidos:
+  - {fileID: 8300000, guid: 8d0410abc95fe460b85bfaf5d8ee27e4, type: 3}
+  - {fileID: 8300000, guid: c6904515538a3482cad0f5f78eab8c21, type: 3}
+  - {fileID: 8300000, guid: f28996b782e4e4aa8bcaa742d8ac2f49, type: 3}
+  VolumenEfectos: 1
+  VolumenAmbiente: 0.6
+  Retro8Bits: 0
+  VolumenMusica: 0.35
+--- !u!114 &672712765541343632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532535215023885286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 586a37e47361f44e48571d7c86fbbb9b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LUM.GameManager
+  UIPrefab: {fileID: 7527091433712605262, guid: dd2ebf44311de43fba0ee041f548e48e, type: 3}
+  CurrentRank: 1
+  Phase: 0
+  LastPlayRevealed: 0
+  AbilityUsedThisTurn: 0
+  TurnCount: 0
+  FinExterno: 0
